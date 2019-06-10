@@ -1,5 +1,6 @@
-Welcome to the FlatCell wiki!
+# Welcome to the FlatCell wiki!
 
-Dev Wiki
+## [Dev Wiki](https://github.com/nhstaple/FlatCell/wiki/Dev)
+This contains documentation referring to the development process and such.
 
-Game Wiki
+## [Game Wiki](https://github.com/nhstaple/FlatCell/wiki/Game)
