@@ -6,7 +6,7 @@ to do more special things.
 
 # Abstract
 ## Inheritance 
-* `IGeo` -> `IAI`
+* [`IGeo`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IGeo.cs) -> [`IAI`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IAI.cs)
 
 ## Code
 ```c#
