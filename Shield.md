@@ -1,13 +1,13 @@
 # [FlatCell/Assets/Scripts/Geos/Shield.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Geos/Shield.cs)
 
-### Shield 
+## Shield 
 This is an abstraction for the geometry's shield. Only handles the logical operations, doesn't actually
 manipulate the player's color and stuff. That's in `Geo.FlameOn()` and `Geo.FlameOff()`.
 
-#### Documentation Comments
+## Documentation Comments
 This abstraction was made during a phase to clean up the code in `GeoObject`. If time were permitted *all* shield logic would be moved to this object- _shield chance_, _shield color lerp_, _`geo` color lerp_, etc. In interest of time and "don't break it if it's not broken", a logically functional shield without cosmetic operations will be turned it.
 
-### Abstract
+## Abstract
 
 ```c#
 namespace Geo.Command
