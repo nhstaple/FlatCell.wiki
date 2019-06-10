@@ -1,6 +1,8 @@
-IGeo page
+# [FlatCell/Assets/Scripts/Interfaces/IGeo.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IGeo.cs)
 ```c#
- public interface IGeo
+namespace Geo.Command
+{
+    public interface IGeo
     {
 /** Player **/
         void MoveTo(Vector3 Location, Vector3 Forward, float Step);
@@ -75,4 +77,5 @@ IGeo page
         void SetDamage(float d);
         void SetSpeed(float s);
     }
+}
 ```
