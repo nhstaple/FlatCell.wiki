@@ -43,9 +43,32 @@ namespace Projectile.Command
 ```
 
 ### Usage
-`DotWeapon.Start()`
+#### From `DotWeapon.Start()`
 ```c#
 this.Projectile = gameObject.AddComponent<DotProjectile>();
 DotProjectile boopCast = (DotProjectile) this.Projectile;
 boopCast.init(this, Damage, Piercing, ProjectileLifetime);
+```
+#### From `GeoObject.OnCollision`
+```c#
+if (collision.gameObject.ToString().Contains("Projectile") && (
+    collision.gameObject.tag != "Player" && this.gameObject.tag != "Player"))
+{
+    IProjectile bullet = collision.gameObject.GetComponent<DotProjectile>();
+    if(!shield.active && 
+        bullet != null &&
+        bullet.GetOwner() != null &&
+        bullet.GetOwner().GetOwner() != null)
+    {
+        lastHitBy = bullet.GetOwner().GetOwner().GetGameObject();
+        float armorBuff = armor;
+        if (armorBuff > .5f)
+        {
+            armorBuff = .5f;
+        }
+        Hurt(bullet.GetDamage() * (1 - armorBuff));
+    }
+    Destroy(collision.gameObject, .1f);
+    deathSource.PlayOneShot(deathSource.clip, 0.4f);
+}
 ```
