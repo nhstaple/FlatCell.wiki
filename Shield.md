@@ -34,4 +34,29 @@ namespace Geo.Command
 ```
 
 ### Usage
-#### 
+#### From `GeoObject.FlameOn()`
+```c#
+if (!shield.active)
+{
+    shield.TurnOn();
+    rend.material.EnableKeyword("_EMISSION");
+    geoColorLerpCounter = 0f;
+    trail.enabled = false;
+}
+```
+#### From `GeoObject.FlameOff()`
+```c#
+public void FlameOff()
+{
+    if (shield.active)
+    {
+        shield.TurnOff();
+        rend.material.DisableKeyword("_EMISSION");
+        trail.enabled = true;
+        shieldLerpCounter = 0;
+        newShieldColor = Random.ColorHSV(0f, 1f, 1f, 1f, 0.5f, 1f);
+    }
+
+    shield.Charge(Time.deltaTime);
+}
+```
