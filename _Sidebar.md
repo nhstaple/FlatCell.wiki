@@ -2,7 +2,7 @@ This is the sidebar
 
 # [Home](https://github.com/nhstaple/FlatCell/wiki)
 
-# [Game](https://github.com/nhstaple/FlatCell/wiki/Game)
+# Game
 ## [Lore](https://github.com/nhstaple/FlatCell/wiki/Lore)
 ## [Mechanics](https://github.com/nhstaple/FlatCell/wiki/Mechanics)
 
