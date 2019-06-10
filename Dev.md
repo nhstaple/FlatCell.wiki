@@ -1,5 +1,5 @@
 # [Classes That Nick Didn't Have Time To Abstract](https://github.com/nhstaple/FlatCell/wiki/Classes-That-Nick-Didn't-Have-Time-To-Abstract)
-### [Shield](https://github.com/nhstaple/FlatCell/wiki/Shields)
+### [Shield](https://github.com/nhstaple/FlatCell/wiki/Shield)
 **Location:**
 `Scripts/Geos/Shield.cs`
 
