@@ -11,7 +11,7 @@ namespace Geo.Command
     {
     /** Data Members **/
         // The shield's energy in seconds.
-        [SerializeField] public float energy = 0;
+        [SerializeField] public float energy { get; private set; } = 0;
 
         // Indicates if the shield is charging.
         [SerializeField] public bool charging { get; private set; } = false;
@@ -20,7 +20,7 @@ namespace Geo.Command
         [SerializeField] public bool active { get; private set; } = false;
 
         // The max value of the energy in seconds.
-        [SerializeField] public float MaxEnergy = 2;
+        [SerializeField] public float MaxEnergy { get; private set; } = 2;
 
     /** Methods **/
         // Sets the max energy
