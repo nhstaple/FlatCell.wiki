@@ -2,10 +2,10 @@
 
 ### IPickup- Pickup Interface
 
-This bad boy is attached to a GameObject, sits there, and waits to be called in DotSpawner.Kill() when an AI
-dies. All values of the pickup are determined to the parent's value on IPickup.Init(). 
+This bad boy is attached to a GameObject, sits there, and waits to be called in `DotSpawner.Kill()` when an AI
+dies. All values of the pickup are determined to the parent's value on `IPickup.init()`. 
 
-Change this logic to determine the values in IPickup.Spawn() if you want the pickups to get the values
+Change this logic to determine the values in `IPickup.Spawn()` if you want the pickups to get the values
 of the owner at death instead of at spawn.
 
 ```c#
