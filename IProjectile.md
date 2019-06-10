@@ -8,34 +8,37 @@ This acts as a programatic spawner for all Projectiles. Ie, an `IWeapon` will co
 * Projectiles spawn GameObjects
 
 ```c#
-public interface IProjectile
+namespace Projectile.Command
 {
+    public interface IProjectile
+    {
 
-    void init(IWeapon owner, float Damage, float Piercing, float ProjectileLifetime);
+        void init(IWeapon owner, float Damage, float Piercing, float ProjectileLifetime);
 
-    // Spawn the projectile at the location.
-    GameObject Spawn(Vector3 Location);
+        // Spawn the projectile at the location.
+        GameObject Spawn(Vector3 Location);
 
-    // Sets the damage and piercing
-    void SetDamage(float Damage, float Piercing);
+        // Sets the damage and piercing
+        void SetDamage(float Damage, float Piercing);
 
-    // Returns a pointer to the weapon that this projectile belongs to.
-    // To get the geo the weapon belongs to call GetOwner on the IWeapon.
-    IWeapon GetOwner();
+        // Returns a pointer to the weapon that this projectile belongs to.
+        // To get the geo the weapon belongs to call GetOwner on the IWeapon.
+        IWeapon GetOwner();
 
-    // Gets the damage of the projectile after it's been fired.
-    float GetDamage();
+        // Gets the damage of the projectile after it's been fired.
+        float GetDamage();
 
-    // Gets the armor piercing of the projectile. Not implemented.
-    float GetPiercing();
+        // Gets the armor piercing of the projectile. Not implemented.
+        float GetPiercing();
 
-    // Sets the lifetime. Effects successive calls to spawn.
-    void SetLifeTime(float time);
+        // Sets the lifetime. Effects successive calls to spawn.
+        void SetLifeTime(float time);
 
-    // Returns how long the projectiles will live.
-    float GetLifeTime();
+        // Returns how long the projectiles will live.
+        float GetLifeTime();
 
-    void SetOwner(IWeapon w);
+        void SetOwner(IWeapon w);
+    }
 }
 ```
 
