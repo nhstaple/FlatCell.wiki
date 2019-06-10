@@ -1,5 +1,5 @@
-[Shield](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Geos/Shield.cs)
-Scripts/Geos/Shield.cs
+[Shield](https://github.com/nhstaple/FlatCell/wiki/Shields)
+**Location:** Scripts/Geos/Shield.cs
 
-[Animation](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Terrain/planeCollision.cs)
-Scripts/Terrain/planeCollision.cs
+[Animation](https://github.com/nhstaple/FlatCell/wiki/Animation)
+**Location:** Scripts/Terrain/planeCollision.cs
