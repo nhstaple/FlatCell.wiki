@@ -23,7 +23,8 @@ namespace AI.Command
 ```
 
 #### Usage
-This is the interface for all AI. Usage, from `DotSpawner.cs`. For more information on behaviour interfaces see `IAIBehaviour` in `IDotBehaviour.cs`. **TODO** needs to be moved to its own file.
+##### From `DotSpawner.Spawn()`
+This is the interface for all AI. For more information on behaviour interfaces see `IAIBehaviour` in `IDotBehaviour.cs`. **TODO** needs to be moved to its own file.
 ```c#  
 // Spawns a Simple Dot. Sets name to a list of tags delim by " ",
 // query with gameObject.ToString.Contains("tag")
