@@ -3,6 +3,9 @@
 # ISpawner - Spawner Interface
 This interface handles the spawning for all AI. See `DotSpawner.cs` for an example implmentation of the spawner.
 
+# Documentation Comments
+It would have been better to have a base `AbstractSpawner` class to derive the [`DotSpawner`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs) from. I chose the approach presented because we decided to decrease the scope of our project to just `dot`s and didn't feel it necessary to waste time abstracting this stage further when the code already works for `dot`s.
+
 # Abstract
 ## Inheritance
 * `ISpawner` -> [`DotSpawner`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs), `LineSpawner`, ...
