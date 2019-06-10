@@ -1,4 +1,12 @@
 # [Classes That Nick Didn't Have Time To Abstract](https://github.com/nhstaple/FlatCell/wiki/Classes-That-Nick-Didn't-Have-Time-To-Abstract)
+### [Shield](https://github.com/nhstaple/FlatCell/wiki/Shields)
+**Location:**
+`Scripts/Geos/Shield.cs`
+
+### [Animation](https://github.com/nhstaple/FlatCell/wiki/Animation)
+**Location:**
+`Scripts/Terrain/planeCollision.cs`
+
 # [Interfaces](https://github.com/nhstaple/FlatCell/wiki/Interfaces)
 ## [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
 The abstact interface that handles all AI logic. More functions should be added here if we ant the AI to do more special things.
