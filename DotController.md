@@ -12,7 +12,7 @@ This is a basic AI controller for a Dot object. I chose to use inheritence (C++ 
 
 This object will have a script attached to it determining it's behaviour, see [`IDotBehaviour.cs`](https://github.com/nhstaple/FlatCell/wiki/IAIBehaviour) for more information. 
 
-This AI can have one of the follow `IDotBehaviours`
+This AI can have one of the follow [`IDotBehaviours`](https://github.com/nhstaple/FlatCell/wiki/IAIBehaviour)
 **V0.1.0**
 * Simple : Move (Default behaviour)
 * Shield : Move, Toggle Shields
