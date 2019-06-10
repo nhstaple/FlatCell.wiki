@@ -34,7 +34,6 @@ public class Animation
 ```c#
 void OnTriggerEnter(Collider other)
 {
-    // if(other.gameObject.ToString().Contains("Player") && !other.gameObject.ToString().Contains("Projectile"))
     if (!other.gameObject.ToString().Contains("Projectile"))
     {
         IGeo[] res = other.gameObject.GetComponents<IGeo>();
