@@ -13,22 +13,25 @@ namespace Geo.Command
         public void SetMaxEnergy(float f)
 
         // Returns ernergy/max
-        float GetPercent()
+        public float GetPercent()
 
         // Adds the energy to this.energy. +/- is handle internally.
-        void AddEnergy(float e)
+        public void AddEnergy(float e)
   
         // Turns the shields on or off. ie, sets this.active
-        void TurnOn()
-        void TurnOff()
+        public void TurnOn()
+        public  void TurnOff()
 
         // Drains energy from the shield.
         // If the energy is empty, then the shield needs to cooldown.
-        void Drain(float e)
+        private void Drain(float e)
 
         // Adds energy back to the shield.
         // If the energy exceeds max then cap it and clear the cooldown flag
-        void Charge(float e)
+        private void Charge(float e)
     }
 }
 ```
+
+### Usage
+#### 
