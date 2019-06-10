@@ -10,7 +10,7 @@ This is a basic AI controller for a Dot object. I chose to use inheritence (C++ 
 * `GeoObject` -> `DotObject` & `IAI`
 * `DotObject` -> `DotController`
 
-This object will have a script attached to it determining it's behaviour, ,see `IDotBehaviour.cs` for more information. 
+This object will have a script attached to it determining it's behaviour, see [`IDotBehaviour.cs`](https://github.com/nhstaple/FlatCell/wiki/IAIBehaviour) for more information. 
 
 This AI can have one of the follow `IDotBehaviours`
 **V0.1.0**
