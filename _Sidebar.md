@@ -23,3 +23,4 @@ This is the sidebar
 ## [Classes That Nick Didn't Have Time To Abstract](https://github.com/nhstaple/FlatCell/wiki/Classes-That-Nick-Didn't-Have-Time-To-Abstract)
 #### [Shield](https://github.com/nhstaple/FlatCell/wiki/Shield)
 #### [Animation](https://github.com/nhstaple/FlatCell/wiki/Animation)
+##### [IPickup](https://github.com/nhstaple/FlatCell/wiki/IPickup)
