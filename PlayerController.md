@@ -12,7 +12,11 @@ Inheritance
 * `DotObject` -> `PlayerController`
 
 ```c#
-public class PlayerController : DotObject
+
+namespace Geo.Command
 {
+    public class PlayerController : DotObject
+    {
+    }
 }
 ```
