@@ -1,6 +1,6 @@
-# [FlatCell/Assets/Scripts/Interfaces/IDotBehaviour.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IDotBehaviour.cs)
+### [FlatCell/Assets/Scripts/Interfaces/IDotBehaviour.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IDotBehaviour.cs)
 
-### IAIBehaviour- AI Behaviour Interface
+# IAIBehaviour- AI Behaviour Interface
 This interface controls all behaviour for AI. To make an AI, define it's Action functions and call them successively in Update().
 
 ##### Actions as of v0.1.0
@@ -8,6 +8,8 @@ This interface controls all behaviour for AI. To make an AI, define it's Action 
 * Shoot
 * Shield
 
+# Abstract
+## Code
 ```c#
 namespace DotBehaviour.Command
 {
