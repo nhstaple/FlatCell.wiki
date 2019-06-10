@@ -1,7 +1,7 @@
 # [FlatCell/Assets/Scripts/Interfaces/IProjectile.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IProjectile.cs)
 
 ### IProjectile - Projectile Interface
-This acts as a programatic spawner for all Projectiles.
+This acts as a programatic spawner for all Projectiles. Ie, an `IWeapon` will contain an `IProjectile` that will call `IProjectile.Spawn()` when `IWeapon.Fire()` is called.
    
 * Geos contain Weapons
 * Weapons contain Projectiles
