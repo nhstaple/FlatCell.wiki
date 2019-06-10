@@ -1,4 +1,12 @@
 # [FlatCell/Assets/Scripts/Interfaces/IGeo.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IGeo.cs)
+
+### IGeo - Geo Object Interface
+
+This is the base interface for all geometric objects in the game, ie all AI and the player.
+ 
+GameObjects are constructed programatically rather than through prefabs. This approach was
+taken because the design approach to his game was to use as many built-in Unity tools as 
+possible to create Flat Cell.
 ```c#
 namespace Geo.Command
 {
