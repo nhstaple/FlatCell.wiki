@@ -1,5 +1,5 @@
-This is the sidebar
-
+# Flat Cell Wiki
+## Wiki Index
 # [Home](https://github.com/nhstaple/FlatCell/wiki)
 
 # Game
