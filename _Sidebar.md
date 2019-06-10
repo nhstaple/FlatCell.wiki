@@ -1,5 +1,5 @@
 This is the sidebar
 
 * [Home](https://github.com/nhstaple/FlatCell/wiki)
-* [Dev]()
-* [Game]()
+* [Dev](https://github.com/nhstaple/FlatCell/wiki/Dev)
+* [Game](https://github.com/nhstaple/FlatCell/wiki/Game)
