@@ -5,6 +5,7 @@ This is the sidebar
 ## [Dev](https://github.com/nhstaple/FlatCell/wiki/Dev)
 ### [Interfaces](https://github.com/nhstaple/FlatCell/wiki/Interfaces)
 #### [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
+#### [IAIBehaviour](https://github.com/nhstaple/FlatCell/wiki/IAIBehaviour)
 #### [IGeo](https://github.com/nhstaple/FlatCell/wiki/IGeo)
 
 ## [Game](https://github.com/nhstaple/FlatCell/wiki/Game)
