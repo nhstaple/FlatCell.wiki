@@ -1,10 +1,14 @@
-# [FlatCell/Assets/Scripts/Interfaces/ISpawner.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/ISpawner.cs)
+### [FlatCell/Assets/Scripts/Interfaces/ISpawner.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/ISpawner.cs)
 
-### ISpawner - Spawner Interface
+# ISpawner - Spawner Interface
 This interface handles the spawning for all AI. See `DotSpawner.cs` for an example implmentation of the spawner.
 
-```c#
+# Abstract
+## Inheritance
+* `ISpawner` -> `DotSpawner, `LineSpawner`, ...
 
+## Code
+```c#
 namespace Spawner.Command
 {
     public interface ISpawner
