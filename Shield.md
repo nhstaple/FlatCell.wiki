@@ -7,8 +7,20 @@ manipulate the player's color and stuff. That's in `Geo.FlameOn()` and `Geo.Flam
 ```c#
 namespace Geo.Command
 {
-    public class Shield : MonoBehaviour // ScriptableObject
+    public class Shield : MonoBehaviour
     {
+        // The shield's energy in seconds.
+        [SerializeField] public float energy = 0;
+
+        // Indicates if the shield is charging.
+        [SerializeField] public bool charging { get; private set; } = false;
+
+        // Indicates if the shields are on.
+        [SerializeField] public bool active { get; private set; } = false;
+
+        // The max value of the energy in seconds.
+        [SerializeField] public float MaxEnergy = 2;
+
         // Sets the max energy
         public void SetMaxEnergy(float f)
 
