@@ -27,7 +27,7 @@ namespace Weapon.Command
 ```
 
 ### Usage
-#### From GeoObject.Start()
+#### From `GeoObject.Start()`
 If the prefab in the level editor has an Initial Weapon initialized. ie, this is used for the player.
 ```c#
 if (InitWeapon != null)
@@ -38,7 +38,7 @@ if (InitWeapon != null)
     weapon.Add(ptr);
 }
 ```
-#### From DotObject.Start()
+#### From `DotObject.Start()`
 If the Dot doesn't have an active gun the copy the prefab and initialize it.
 ```c#
 if (ActiveGun == null)
