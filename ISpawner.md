@@ -5,7 +5,7 @@ This interface handles the spawning for all AI. See `DotSpawner.cs` for an examp
 
 # Abstract
 ## Inheritance
-* `ISpawner` -> `DotSpawner`, `LineSpawner`, ...
+* `ISpawner` -> [`DotSpawner`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs), `LineSpawner`, ...
 
 ## Code
 ```c#
