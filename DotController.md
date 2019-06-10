@@ -17,8 +17,8 @@ This AI can have one of the follow [`IDotBehaviours`](https://github.com/nhstapl
 # Abstract
 ## Inheritance
 * [`IGeo`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IGeo.cs) & `MonoBehaviour` -> [`GeoObject`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Geos/GeoObject.cs)
-* [`GeoObject`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Geos/GeoObject.cs) -> [`DotObject`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Geos/DotObject.cs) & `IAI`
-* [`DotObject`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Geos/DotObject.cs) -> `DotController`
+* [`GeoObject`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Geos/GeoObject.cs) -> [`DotObject`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Geos/DotObject.cs) & [`IAI`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IAI.cs)
+* [`DotObject`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Geos/DotObject.cs) -> [`DotController`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Controllers/DotController.cs)
 
 ## Code
 ```c#
