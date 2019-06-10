@@ -4,11 +4,7 @@
 
 For more information see [`IAI`](https://github.com/nhstaple/FlatCell/wiki/IAI) to see what methods are available on this object.
 
-This is a basic AI controller for a Dot object. I chose to use inheritence (C++ what up) to derive:
-
-* `IGeo` & `MonoBehaviour` -> `GeoObject`
-* `GeoObject` -> `DotObject` & `IAI`
-* `DotObject` -> `DotController`
+This is a basic AI controller for a Dot object.
 
 This object will have a script attached to it determining it's behaviour, see [`IDotBehaviour.cs`](https://github.com/nhstaple/FlatCell/wiki/IAIBehaviour) for more information. 
 
@@ -19,6 +15,12 @@ This AI can have one of the follow [`IDotBehaviours`](https://github.com/nhstapl
 * Shoot  : Move, Toggle Weapon
 
 # Abstract
+## Inheritance
+* `IGeo` & `MonoBehaviour` -> `GeoObject`
+* `GeoObject` -> `DotObject` & `IAI`
+* `DotObject` -> `DotController`
+
+## Code
 ```c#
 namespace Geo.Command
 {
