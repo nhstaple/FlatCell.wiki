@@ -7,6 +7,7 @@ This is the sidebar
 #### [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
 #### [IAIBehaviour](https://github.com/nhstaple/FlatCell/wiki/IAIBehaviour)
 #### [IGeo](https://github.com/nhstaple/FlatCell/wiki/IGeo)
+#### [IPickup](https://github.com/nhstaple/FlatCell/wiki/IPickup)
 
 ## [Game](https://github.com/nhstaple/FlatCell/wiki/Game)
 ### [Lore](https://github.com/nhstaple/FlatCell/wiki/Lore)
