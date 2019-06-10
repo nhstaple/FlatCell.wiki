@@ -1,11 +1,6 @@
-# [Classes That Nick Didn't Have Time To Abstract](https://github.com/nhstaple/FlatCell/wiki/Classes-That-Nick-Didn't-Have-Time-To-Abstract)
-### [Shield](https://github.com/nhstaple/FlatCell/wiki/Shield)
-**Location:**
-`Scripts/Geos/Shield.cs`
-
-### [Animation](https://github.com/nhstaple/FlatCell/wiki/Animation)
-**Location:**
-`Scripts/Terrain/planeCollision.cs`
+# Controllers
+### [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
+### [DotController](https://github.com/nhstaple/FlatCell/wiki/DotController)
 
 # [Interfaces](https://github.com/nhstaple/FlatCell/wiki/Interfaces)
 ## [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
@@ -28,3 +23,12 @@ This interface handles the spawning for all AI
 
 ## [IWeapon](https://github.com/nhstaple/FlatCell/wiki/IWeapon)
 Each piece of geometry has a weapon, think of player in Call of Duty has a gun. 
+
+# [Classes That Nick Didn't Have Time To Abstract](https://github.com/nhstaple/FlatCell/wiki/Classes-That-Nick-Didn't-Have-Time-To-Abstract)
+### [Shield](https://github.com/nhstaple/FlatCell/wiki/Shield)
+**Location:**
+`Scripts/Geos/Shield.cs`
+
+### [Animation](https://github.com/nhstaple/FlatCell/wiki/Animation)
+**Location:**
+`Scripts/Terrain/planeCollision.cs`
