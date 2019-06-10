@@ -9,6 +9,7 @@ namespace Geo.Command
 {
     public class Shield : MonoBehaviour
     {
+    /** Data Members **/
         // The shield's energy in seconds.
         [SerializeField] public float energy = 0;
 
@@ -21,6 +22,7 @@ namespace Geo.Command
         // The max value of the energy in seconds.
         [SerializeField] public float MaxEnergy = 2;
 
+    /** Methods **/
         // Sets the max energy
         public void SetMaxEnergy(float f)
 
