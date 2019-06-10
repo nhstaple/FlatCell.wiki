@@ -1,0 +1,34 @@
+# [FlatCell/Assets/Scripts/Geos/Shield.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Geos/Shield.cs)
+
+### Shield 
+This is an abstraction for the geometry's shield. Only handles the logical operations, doesn't actually
+manipulate the player's color and stuff. That's in `Geo.FlameOn()` and `Geo.FlameOff()`.
+
+```c#
+namespace Geo.Command
+{
+    public class Shield : MonoBehaviour // ScriptableObject
+    {
+        // Sets the max energy
+        public void SetMaxEnergy(float f)
+
+        // Returns ernergy/max
+        float GetPercent()
+
+        // Adds the energy to this.energy. +/- is handle internally.
+        void AddEnergy(float e)
+  
+        // Turns the shields on or off. ie, sets this.active
+        void TurnOn()
+        void TurnOff()
+
+        // Drains energy from the shield.
+        // If the energy is empty, then the shield needs to cooldown.
+        void Drain(float e)
+
+        // Adds energy back to the shield.
+        // If the energy exceeds max then cap it and clear the cooldown flag
+        void Charge(float e)
+    }
+}
+```
