@@ -1,5 +1,5 @@
 # [Animation](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Terrain/planeCollision.cs)
-**Lives in** `Scripts/Terrain/planeCollision.cs`
+**Lives in** [`Scripts/Terrain/planeCollision.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Terrain/planeCollision.cs)
 
 This handles the asynchronous lerping of color. This probably overly complicates the code and is responsible for the shield color flicker bug, but... it sounded like a good idea at the time and it works for the color change on the planeCollision.
 
