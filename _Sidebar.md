@@ -7,11 +7,11 @@ This is the sidebar
 ## [Mechanics](https://github.com/nhstaple/FlatCell/wiki/Mechanics)
 
 # [Dev](https://github.com/nhstaple/FlatCell/wiki/Dev)
-## [Controllers](https://github.com/nhstaple/FlatCell/wiki/Controllers)
+## Controllers
 ##### [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
 ##### [DotController](https://github.com/nhstaple/FlatCell/wiki/DotController)
 
-## [Interfaces](https://github.com/nhstaple/FlatCell/wiki/Interfaces)
+## Interfaces
 ##### [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
 ##### [IAIBehaviour](https://github.com/nhstaple/FlatCell/wiki/IAIBehaviour)
 ##### [IGeo](https://github.com/nhstaple/FlatCell/wiki/IGeo)
