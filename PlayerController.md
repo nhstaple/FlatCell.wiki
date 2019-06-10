@@ -5,14 +5,12 @@ The player controller script that handles user input and stuff.
 ## KYLE TODO Document input logic
 
 # Abstract
-
-Inheritance
+## Inheritance
 * `IGeo` & `MonoBehaviour` -> `GeoObject`
 * `GeoObject` -> `DotObject`
 * `DotObject` -> `PlayerController`
-
+## Code
 ```c#
-
 namespace Geo.Command
 {
     public class PlayerController : DotObject
