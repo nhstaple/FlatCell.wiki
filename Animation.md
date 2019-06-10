@@ -18,7 +18,6 @@ public class Animation
     // Used for calls backs 
     public IEnumerator WaitForSecondsThenExecute(Action method, float waitTime);
 
-
     // Runs a function after waitTime.
     // Used for calls backs 
     // source https://answers.unity.com/questions/516798/executing-an-action-after-a-coroutine-has-finished.html
@@ -27,5 +26,31 @@ public class Animation
     // Changing the upper and lower bounds will increase the spread at which this coroutine yields.
     // Ie, makes it look different.
     public IEnumerator lerpColor(float lerpTime, Material mat, Color targetColor, bool locked = false, float frameMulti = 2f, float juiceLowerRange = 1f, float juiceUpperRange = 2f);
+}
+```
+
+### Usage
+#### From `planeCollision.OnTriggerEnter()`
+```c#
+void OnTriggerEnter(Collider other)
+{
+    // if(other.gameObject.ToString().Contains("Player") && !other.gameObject.ToString().Contains("Projectile"))
+    if (!other.gameObject.ToString().Contains("Projectile"))
+    {
+        IGeo[] res = other.gameObject.GetComponents<IGeo>();
+        if (res.Length > 0)
+        {
+            IGeo geo = res[0];
+            if (geo != null)
+            {
+                // a primitive synch lock
+                if (animLock == false)
+                {
+                    coroutine = anim.lerpColor(animTime, GetComponent<Renderer>().material, geo.GetColor(), animLock);
+                    StartCoroutine(coroutine);
+                }
+            }
+        }
+    }
 }
 ```
