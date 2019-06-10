@@ -1,6 +1,6 @@
-# [FlatCell/Assets/Scripts/Interfaces/IProjectile.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IProjectile.cs)
+### [FlatCell/Assets/Scripts/Interfaces/IProjectile.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IProjectile.cs)
 
-### IProjectile - Projectile Interface
+# IProjectile - Projectile Interface
 This acts as a programatic spawner for all Projectiles. Ie, an [`IWeapon`](https://github.com/nhstaple/FlatCell/wiki/IWeapon) will contain an [`IProjectile`](https://github.com/nhstaple/FlatCell/wiki/IProjectile) that will call `IProjectile.Spawn()` when `IWeapon.Fire()` is called.
    
 * Geos contain Weapons
@@ -9,6 +9,12 @@ This acts as a programatic spawner for all Projectiles. Ie, an [`IWeapon`](https
 
 Projectiles will die `.1f` seconds after impact. See `GeoObject.OnCollision()` for more details.
 
+# Abstract
+## Inheritance
+* `IProjectile` -> `ProjectileObject`
+* `ProjectileObject` -> `DotProjectile`, `LineProjectile`, ...
+
+## Code
 ```c#
 namespace Projectile.Command
 {
