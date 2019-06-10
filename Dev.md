@@ -1,3 +1,4 @@
+# [Classes That Nick Didn't Have Time To Abstract](https://github.com/nhstaple/FlatCell/wiki/Classes-That-Nick-Didn't-Have-Time-To-Abstract)
 # [Interfaces](https://github.com/nhstaple/FlatCell/wiki/Interfaces)
 ## [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
 The abstact interface that handles all AI logic. More functions should be added here if we ant the AI to do more special things.
