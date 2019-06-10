@@ -2,7 +2,7 @@
 
 ### Dot Controller - dot AI that just moves
 
-For more information see `IAI` to see what methods are available on this object.
+For more information see [`IAI`](https://github.com/nhstaple/FlatCell/wiki/IAI) to see what methods are available on this object.
 
 This is a basic AI controller for a Dot object. I chose to use inheritence (C++ what up) to derive:
 
