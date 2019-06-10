@@ -1,6 +1,9 @@
 # Controllers
-### [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
-### [DotController](https://github.com/nhstaple/FlatCell/wiki/DotController)
+## [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
+The player controller script that handles user input and stuff.
+
+## [DotController](https://github.com/nhstaple/FlatCell/wiki/DotController)
+This is a basic AI controller for a Dot object.
 
 # [Interfaces](https://github.com/nhstaple/FlatCell/wiki/Interfaces)
 ## [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
