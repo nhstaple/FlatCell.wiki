@@ -5,7 +5,7 @@ Each piece of geometry has a weapon, think of player in _Call of Duty_ has a gun
 
 # Abstract
 ## Inheritance
-* [`IWeapon`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IWeapon.cs) -> [`DotWeapon`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Weapons%20%26%20Projectiles/DotWeapon.cs), `LineWeapon`, ...
+1. [`IWeapon`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IWeapon.cs) -> [`DotWeapon`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Weapons%20%26%20Projectiles/DotWeapon.cs), `LineWeapon`, ...
 ## Code
 ```c#
 namespace Weapon.Command
