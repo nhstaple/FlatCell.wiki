@@ -8,7 +8,7 @@ It would have been better to have a base `AbstractSpawner` class to derive the [
 
 # Abstract
 ## Inheritance
-* `ISpawner` -> [`DotSpawner`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs), `LineSpawner`, ...
+* [`ISpawner`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/ISpawner.cs) -> [`DotSpawner`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs), `LineSpawner`, ...
 
 ## Code
 ```c#
