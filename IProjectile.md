@@ -42,9 +42,9 @@ namespace Projectile.Command
 }
 ```
 
-Usage
+### Usage
+`DotWeapon.Start()`
 ```c#
-// From DotWeapon.cs
 this.Projectile = gameObject.AddComponent<DotProjectile>();
 DotProjectile boopCast = (DotProjectile) this.Projectile;
 boopCast.init(this, Damage, Piercing, ProjectileLifetime);
