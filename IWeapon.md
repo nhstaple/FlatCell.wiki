@@ -1,7 +1,7 @@
 # [FlatCell/Assets/Scripts/Interfaces/IWeapon.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IWeapon.cs)
 
 ### IWeapon - Weapon Interface
-Each piece of geometry has a weapon, think of player in _Call of Duty_ has a gun. Each weapon has an associate `IProjectile` that is used to spawn new projectiles. If you want to make special ammunition, new weapons, etc., see `DotProjectile.cs` for an example.
+Each piece of geometry has a weapon, think of player in _Call of Duty_ has a gun. Each weapon has an associate [`IProjectile`](https://github.com/nhstaple/FlatCell/wiki/IProjectile) that is used to spawn new projectiles. If you want to make special ammunition, new weapons, etc., see `DotProjectile.cs` for an example.
 
 ```c#
 namespace Weapon.Command
