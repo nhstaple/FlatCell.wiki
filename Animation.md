@@ -45,8 +45,7 @@ void OnTriggerEnter(Collider other)
                 // a primitive synch lock
                 if (animLock == false)
                 {
-                    coroutine = anim.lerpColor(animTime, GetComponent<Renderer>().material, geo.GetColor(), animLock);
-                    StartCoroutine(coroutine);
+                    StartCoroutine(anim.lerpColor(animTime, GetComponent<Renderer>().material, geo.GetColor(), animLock));
                 }
             }
         }
