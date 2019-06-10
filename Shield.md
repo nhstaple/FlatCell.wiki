@@ -47,6 +47,25 @@ namespace Geo.Command
 }
 ```
 
+### Update()
+```c#
+public void Update()
+{
+    if(active && !charging)
+    {
+        Drain(Time.deltaTime);
+    }
+    else if(charging)
+    {
+        Charge(Time.deltaTime);
+    }
+    else
+    {
+
+    }
+}
+```
+
 ### Usage
 #### From `GeoObject.FlameOn()`
 ```c#
