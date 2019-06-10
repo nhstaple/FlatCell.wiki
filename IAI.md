@@ -1,9 +1,14 @@
-# [FlatCell/Assets/Scripts/Interfaces/IAI.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IAI.cs)
+### [FlatCell/Assets/Scripts/Interfaces/IAI.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IAI.cs)
 
-### IAI - AI Interface
+# IAI - AI Interface
 The abstact interface that handles all AI logic. More functions should be added here if we ant the AI
 to do more special things.
 
+# Abstract
+## Inheritance 
+* `IGeo` -> `IAI`
+
+## Code
 ```c#
 namespace AI.Command
 {
@@ -22,7 +27,7 @@ namespace AI.Command
 }
 ```
 
-#### Usage
+# Usage
 ##### From `DotSpawner.Spawn()`
 This is the interface for all AI. For more information on behaviour interfaces see [`IAIBehaviour`](https://github.com/nhstaple/FlatCell/wiki/IAIBehaviour) in `IDotBehaviour.cs`. **TODO** needs to be moved to its own file.
 ```c#  
