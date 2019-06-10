@@ -24,7 +24,7 @@ namespace Geo.Command
 
     /** Methods **/
         // Sets the max energy
-        public void SetMaxEnergy(float f)
+        public void SetMaxEnergy(float f);
 
         // Returns ernergy/max
         public float GetPercent();
