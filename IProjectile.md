@@ -11,8 +11,8 @@ Projectiles will die `.1f` seconds after impact. See `GeoObject.OnCollision()` f
 
 # Abstract
 ## Inheritance
-* `IProjectile` -> `ProjectileObject`
-* `ProjectileObject` -> `DotProjectile`, `LineProjectile`, ...
+* [`IProjectile`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IProjectile.cs) -> [`ProjectileObject`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Weapons%20%26%20Projectiles/ProjectileObject.cs)
+* [`ProjectileObject`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Weapons%20%26%20Projectiles/ProjectileObject.cs) -> [`DotProjectile`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Weapons%20%26%20Projectiles/DotProjectile.cs), `LineProjectile`, ...
 
 ## Code
 ```c#
