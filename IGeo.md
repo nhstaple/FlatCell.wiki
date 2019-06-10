@@ -9,6 +9,10 @@ taken because the design approach to his game was to use as many built-in Unity 
 possible to create Flat Cell.
 
 # Abstract
+## Inheritance 
+* `IGeo` -> `IAI`, `GeoObject`
+* `GeoObject` -> `DotObject`, `LineObject`, ...
+
 ## Code
 ```c#
 namespace Geo.Command
