@@ -1,6 +1,6 @@
-# [Scripts/Controllers/DotController.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Controllers/DotController.cs)
+### [Scripts/Controllers/DotController.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Controllers/DotController.cs)
 
-### Dot Controller - dot AI that just moves
+# Dot Controller - dot AI that just moves
 
 For more information see [`IAI`](https://github.com/nhstaple/FlatCell/wiki/IAI) to see what methods are available on this object.
 
@@ -18,7 +18,17 @@ This AI can have one of the follow [`IDotBehaviours`](https://github.com/nhstapl
 * Shield : Move, Toggle Shields
 * Shoot  : Move, Toggle Weapon
 
-### Usage
+# Abstract
+```c#
+namespace Geo.Command
+{
+    public class DotObject : GeoObject
+    {
+    }
+}
+```
+
+# Usage
 #### From `DotSpawner.Spawn()`
 ```c#
 // Make a Game Object.
