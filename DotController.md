@@ -2,7 +2,11 @@
 
 ### Dot Controller - dot AI that just moves
 
-This is a basic AI controller for a Dot object. I chose to use inheritence (C++ what up) to derive: `geo` -> `DotObject` & `IAI` -> `DotController`.
+This is a basic AI controller for a Dot object. I chose to use inheritence (C++ what up) to derive:
+
+* `IGeo` & `MonoBehaviour` -> `GeoObject`
+* `GeoObject` -> `DotObject` & `IAI`
+* `DotObject` -> `DotController`
 
 This object will have a script attached to it determining it's behaviour, ,see `IDotBehaviour.cs` for more information. 
 
@@ -11,3 +15,18 @@ This AI can have one of the follow `IDotBehaviours`
 * Simple : Move (Default behaviour)
 * Shield : Move, Toggle Shields
 * Shoot  : Move, Toggle Weapon
+
+### Usage
+#### From `DotSpawner.Spawn()`
+```c#
+// Make a Game Object.
+GameObject Dot = new GameObject("Geo Shooter Dot" + counter);
+
+// Attach an AI controller.
+IGeo ai = Dot.AddComponent<DotController>();
+ai.init(Speed, MaxHealth, FireRate, FireChance, ShieldChance, EnableTrail);
+
+// Attach a shooter behaviour and init.
+ShooterDotBehaviour b = Dot.AddComponent<ShooterDotBehaviour>();
+b.init(ai); 
+```
