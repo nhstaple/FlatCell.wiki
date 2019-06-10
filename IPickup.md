@@ -1,13 +1,17 @@
-# [FlatCell/Assets/Scripts/Interfaces/IPickup.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IPickup.cs)
+### [FlatCell/Assets/Scripts/Interfaces/IPickup.cs](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Interfaces/IPickup.cs)
 
-### IPickup- Pickup Interface
+# IPickup- Pickup Interface
 
-This bad boy is attached to a GameObject, sits there, and waits to be called in `DotSpawner.Kill()` when an AI
-dies. All values of the pickup are determined to the parent's value on `IPickup.init()`. 
+This bad boy is attached to a GameObject, sits there, and waits to be called in `DotSpawner.Kill()` when an AI dies. All values of the pickup are determined to the parent's value on `IPickup.init()`. 
 
 Change this logic to determine the values in `IPickup.Spawn()` if you want the pickups to get the values
 of the owner at death instead of at spawn.
 
+# Documentation Comments
+A better approach would have been to use `enums` for the types instead of strings. Also, the pickups could have derived from a base class and we could have implemented each type of pickup as its own class instead of having one type of pickup that handles the logic for *all* types of pickup data.
+
+# Abstract
+## Code
 ```c#
 namespace Pickup.Command
 {
