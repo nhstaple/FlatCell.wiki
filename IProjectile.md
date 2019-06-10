@@ -7,6 +7,8 @@ This acts as a programatic spawner for all Projectiles. Ie, an `IWeapon` will co
 * Weapons contain Projectiles
 * Projectiles spawn GameObjects
 
+Projectiles will die `.1f` seconds after impact. See `GeoObject.OnCollision()` for more details.
+
 ```c#
 namespace Projectile.Command
 {
