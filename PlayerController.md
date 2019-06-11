@@ -48,37 +48,7 @@ namespace Geo.Command
         {
             base.Update();
             gameObject.GetComponent<Rigidbody>().velocity = Vector3.zero;
-            /*
-            if(transform.localScale.x <= 25 && GrowFlag)
-            {
-                transform.localScale += new Vector3(0.1f, 0.00f, 0.0f);
-                if(transform.localScale.x >= 25)
-                {
-                    GrowFlag = false;
-                }
-            }
-            else if(transform.localScale.x >= 5 && !GrowFlag)
-            {
-                transform.localScale -= new Vector3(0.1f, 0.00f, 0.0f);
-                if (transform.localScale.x <= 5)
-                {
-                    GrowFlag = true;
-                }
-            }
-
-            // Check for incremental evolution.
-            if (GetScore() >= 25)
-            {
-                transform.localScale = new Vector3(50, 1, 1);
-                SpawnOffset = initSpawnOffset + 15;
-            }
-            else
-            {
-                transform.localScale = new Vector3(25 + killHistory["Dot"], 25 - killHistory["Dot"], 25 - killHistory["Dot"]);
-                SpawnOffset = initSpawnOffset + (int)killHistory["Dot"];
-            }
-            */
-
+      
             modifiedSpeed = Speed;
 
             if (Input.GetButton("Jump") && EnableBoost)
