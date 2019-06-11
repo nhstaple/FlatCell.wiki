@@ -22,6 +22,19 @@ public void Update()
 ```
 For more on the spawner see [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs).
 ##### AI Spawn
+The spawner keeps track of how many AI are alive in a list. If that amount is less than a certain amount it spawns another variable.
+```c#
+void Update()
+{
+    Lottery(1000f);
+
+    if(Alive.Count < NumDots)
+    {
+        Spawn();
+    }
+}
+```
+
 ##### Kill Tracking
 
 # Controllers
