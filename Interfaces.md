@@ -1,3 +1,5 @@
+##### Nick S. - Game Logic
+
 ## [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
 The abstact interface that handles all AI logic. More functions should be added here if we ant the AI to do more special things.
 
