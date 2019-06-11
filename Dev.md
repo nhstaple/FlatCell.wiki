@@ -5,32 +5,3 @@
 # [Controllers](https://github.com/nhstaple/FlatCell/wiki/Controllers)
 
 # [Interfaces](https://github.com/nhstaple/FlatCell/wiki/Interfaces)
-#### [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
-The abstact interface that handles all AI logic. More functions should be added here if we ant the AI to do more special things.
-
-#### [IAIBehaviour](https://github.com/nhstaple/FlatCell/wiki/IAIBehaviour)
-This interface controls all behaviour for AI. To make an AI, define it's Action functions and call them successively in Update().
-
-#### [IGeo](https://github.com/nhstaple/FlatCell/wiki/IGeo)
-This is the base interface for all geometric objects in the game, ie all AI and the player.
-
-#### [IPickup](https://github.com/nhstaple/FlatCell/wiki/IPickup)
-This bad boy is attached to a GameObject, sits there, and waits to be called in DotSpawner.Kill() when an AI dies.
-
-#### [IProjectile](https://github.com/nhstaple/FlatCell/wiki/IProjectile)
-This acts as a programatic spawner for all Projectiles. 
-
-#### [ISpawner](https://github.com/nhstaple/FlatCell/wiki/ISpawner)
-This interface handles the spawning for all AI
-
-#### [IWeapon](https://github.com/nhstaple/FlatCell/wiki/IWeapon)
-Each piece of geometry has a weapon, think of player in Call of Duty has a gun. 
-
-# [Classes That Nick Didn't Have Time To Abstract](https://github.com/nhstaple/FlatCell/wiki/Classes-That-Nick-Didn't-Have-Time-To-Abstract)
-#### [Shield](https://github.com/nhstaple/FlatCell/wiki/Shield)
-**Location:**
-`Scripts/Geos/Shield.cs`
-
-#### [Animation](https://github.com/nhstaple/FlatCell/wiki/Animation)
-**Location:**
-`Scripts/Terrain/planeCollision.cs`
