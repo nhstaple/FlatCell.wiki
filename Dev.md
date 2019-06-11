@@ -14,3 +14,4 @@ Information about... _abstraction_ 😲
 Information about the UI.
 
 # [Classes That Nick Didn't Have Time To Abstract](https://github.com/nhstaple/FlatCell/wiki/Classes-That-Nick-Didn't-Have-Time-To-Abstract)
+Classes that Nick just made and didn't have time to formalize.
