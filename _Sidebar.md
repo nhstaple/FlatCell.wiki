@@ -8,7 +8,7 @@
 
 # [Dev](https://github.com/nhstaple/FlatCell/wiki/Dev)
 ## [Game States](https://github.com/nhstaple/FlatCell/wiki/GameStates)
-## Controllers
+## [Controllers](https://github.com/nhstaple/FlatCell/wiki/Controllers)
 #### [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
 #### [DotController](https://github.com/nhstaple/FlatCell/wiki/DotController)
 
