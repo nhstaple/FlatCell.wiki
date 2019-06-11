@@ -1,7 +1,8 @@
 # Flat Cell Wiki
 ### [Home](https://github.com/nhstaple/FlatCell/wiki)
 
-# Game
+# [Game](https://github.com/nhstaple/FlatCell/wiki/Game)
+### [Controls](https://github.com/nhstaple/FlatCell/wiki/Controls)
 ### [Lore](https://github.com/nhstaple/FlatCell/wiki/Lore)
 ### [Narrative](https://github.com/nhstaple/FlatCell/wiki/Narrative)
 ### [Mechanics](https://github.com/nhstaple/FlatCell/wiki/Mechanics)
