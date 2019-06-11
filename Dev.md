@@ -55,6 +55,8 @@ public void Kill(GameObject dead, GameObject killer = null)
 ```
 ### [`GeoObject.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/GeoObject.cs)
 ```c#
+Dictionary<string, int> killHistory;
+
 public void AddKill(string name)
 {
     // ...
