@@ -1,13 +1,13 @@
 # Game States
-#### Start Menu
+### Start Menu
 **TODO DAVID**
 
-#### Sub Menus
+### Sub Menus
 **TODO DAVID**
 
-#### Main Game Loop
-##### Death & Respawn
-###### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/GeoObject.cs)
+### Main Game Loop
+#### Death & Respawn
+##### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/GeoObject.cs)
 All `geo` objects have a health variable that gets checked in the update loop. If it's less than 0 than it call the spawner's kill method. 
 
 ```c#
@@ -23,9 +23,9 @@ public void Update()
 }
 ```
 
-##### AI Spawn
+#### AI Spawn
 The spawner keeps track of how many AI are alive in a list. If that amount is less than a certain amount it spawns another variable.
-##### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs)
+#### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs)
 ```c#
 void Update()
 {
@@ -38,10 +38,10 @@ void Update()
 }
 ```
 
-##### Kill Tracking
+#### Kill Tracking
 The `geo`s have a hash table that maps the string of the type of AI they kill to the amount of kills that they have. Each time an AI is kill the `geo` that last hit it has it's `killHistory<string, int>` updated.
 
-###### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs)
+##### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs)
 ```c#
 public void Kill(GameObject dead, GameObject killer = null)
 {
@@ -51,7 +51,7 @@ public void Kill(GameObject dead, GameObject killer = null)
     // ...
 }
 ```
-###### [`GeoObject.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/GeoObject.cs)
+##### [`GeoObject.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/GeoObject.cs)
 ```c#
 public void AddKill(string name)
 {
