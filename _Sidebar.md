@@ -7,6 +7,7 @@
 ### [Mechanics](https://github.com/nhstaple/FlatCell/wiki/Mechanics)
 
 # [Dev](https://github.com/nhstaple/FlatCell/wiki/Dev)
+## [Game States][PlayerController](https://github.com/nhstaple/FlatCell/wiki/GameStates)
 ## Controllers
 #### [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
 #### [DotController](https://github.com/nhstaple/FlatCell/wiki/DotController)
