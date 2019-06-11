@@ -8,6 +8,38 @@ This interface controls all behaviour for AI. To make an AI, define it's Action 
 * Shoot
 * Shield
 
+# How to make a new behaviour script
+## Example from `ShooterDotBehaviour.cs`
+Inherit from `SimpleDotBehaviour.cs`
+```c#
+class ShooterDotBehaviour : SimpleDotBehaviour
+{
+    // Call base and set the type.
+    new void Start()
+    {
+        base.Start();
+        type = "Shooter Dot";
+    }
+
+    // Call base which Moves and Checkscore.
+    // Then call any functions you define.
+    new public void Update()
+    {
+        base.Update();
+        Fire();
+    }
+
+    // Define any new functions.
+    new public void Fire()
+    {
+        if (Random.Range(0, 100) <= owner.GetFireChance())
+        {
+            owner.Shoot();
+        }
+    }
+}
+```
+
 # Abstract
 ## Code
 ```c#
