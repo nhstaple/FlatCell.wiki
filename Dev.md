@@ -7,6 +7,7 @@
 
 #### Main Game Loop
 ##### Death & Respawn
+###### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs)
 **`GeoObject.cs`** all `geo` objects have a health variable-
 ```c#
 public void Update()
@@ -20,23 +21,47 @@ public void Update()
     // ...
 }
 ```
-For more on the spawner see [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs).
+
 ##### AI Spawn
 The spawner keeps track of how many AI are alive in a list. If that amount is less than a certain amount it spawns another variable.
+##### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs)
 ```c#
 void Update()
 {
-    Lottery(1000f);
-
+    // ...
     if(Alive.Count < NumDots)
     {
         Spawn();
     }
+    // ...
 }
 ```
 
 ##### Kill Tracking
+The `geo`s have a hash table that maps the string of the type of AI they kill to the amount of kills that they have. Each time an AI is kill the `geo` that last hit it has it's `killHistory<string, int>` updated.
 
+###### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs)
+```c#
+public void Kill(GameObject dead, GameObject killer = null)
+{
+    // ...
+    IGeo geo = killer.gameObject.GetComponent<DotController>();
+    geo.AddKill("Dot");
+    // ...
+}
+```
+###### [`GeoObject.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/GeoObject.cs)
+```c#
+public void AddKill(string name)
+{
+    // ...
+    if (killHistory.ContainsKey(name))
+    {
+        killHistory[name]++;
+    }
+    // ...
+}
+```
 # Controllers
 #### [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
 The player controller script that handles user input and stuff.
