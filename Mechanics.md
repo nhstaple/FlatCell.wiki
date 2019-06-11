@@ -1,4 +1,7 @@
 # Version 1.0.0
+## Terrain Color
+The color of the terrain changes slowly to the last piece of `geo` that enters it.
+
 ## Move
 The player and enemy AI can move.
 
