@@ -7,8 +7,9 @@
 
 #### Main Game Loop
 ##### Death & Respawn
-###### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs)
-**`GeoObject.cs`** all `geo` objects have a health variable-
+###### [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/GeoObject.cs)
+All `geo` objects have a health variable that gets checked in the update loop. If it's less than 0 than it call the spawner's kill method. 
+
 ```c#
 public void Update()
 {
