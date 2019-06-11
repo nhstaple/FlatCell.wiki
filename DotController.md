@@ -22,10 +22,78 @@ This AI can have one of the follow [`IDotBehaviours`](https://github.com/nhstapl
 
 ## Code
 ```c#
-namespace Geo.Command
+// DotController.cs
+// Nick S.
+// Game Logic - AI
+
+using UnityEngine;
+using DotBehaviour.Command;
+using AI.Command;
+using Geo.Command;
+
+
+public class DotController : DotObject, IAI
 {
-    public class DotObject : GeoObject
+    protected GameObject player;
+
+    protected float timer = 0.0f;
+
+    protected float initSpeed;
+    protected float initDamage;
+
+    protected IDotBehaviour behaviour;
+
+    public void SetBehaviour(IDotBehaviour b)
     {
+        if(b != null)
+        {
+            Debug.Log("Set a new behaviour: ");
+            behaviour = b;
+        }
+    }
+
+    public void init(IDotBehaviour behaviour, float Speed, float MaxHP, float FireRate, float FireChance, float ShieldChance, bool ShowTrail = false, bool DrawDebugLine = false)
+    {
+        if(behaviour != null)
+        {
+            this.behaviour = behaviour;
+        }
+        this.DrawDebugLine = DrawDebugLine;
+        base.init(Speed, MaxHP, FireRate, FireChance, ShieldChance, ShowTrail);
+    }
+
+    new public void Start()
+    {
+        base.Start();
+        player = GameObject.FindGameObjectWithTag("Player");
+
+        shield.SetMaxEnergy(InitMaxShieldEnergy);
+        initSpeed = Speed;
+        initDamage = Damage;
+        if(behaviour == null)
+        {
+            SimpleDotBehaviour simple = gameObject.AddComponent<SimpleDotBehaviour>();
+            simple.init(this);
+            behaviour = simple;
+        }
+    }
+
+    new public void Update()
+    {
+        base.Update();
+    }
+
+    new public void OnCollisionEnter(Collision collision)
+    {
+        base.OnCollisionEnter(collision);
+
+        if (collision.gameObject.ToString().Contains("Geo") ||
+            collision.gameObject.ToString().Contains("Player"))
+        {
+            movementDirection = Vector3.zero;
+        }
+
+        return;
     }
 }
 ```
