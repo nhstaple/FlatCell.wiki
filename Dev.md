@@ -1,13 +1,8 @@
 ### This is the main development wiki for the ECS 189L crowd of people.
 
-# Game States
+# [Game States](https://github.com/nhstaple/FlatCell/wiki/GameStates)
 
-# Controllers
-#### [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
-The player controller script that handles user input and stuff.
-
-#### [DotController](https://github.com/nhstaple/FlatCell/wiki/DotController)
-This is a basic AI controller for a Dot object.
+# [Controllers](https://github.com/nhstaple/FlatCell/wiki/Controllers)
 
 # [Interfaces](https://github.com/nhstaple/FlatCell/wiki/Interfaces)
 #### [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
