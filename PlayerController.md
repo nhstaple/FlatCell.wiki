@@ -2,7 +2,7 @@
 
 The player controller script that handles user input and stuff.
 
-## KYLE TODO Document input logic
+
 
 # Abstract
 ## Inheritance
