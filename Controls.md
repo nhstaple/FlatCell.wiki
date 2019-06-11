@@ -12,3 +12,9 @@
 * **Movement** – up arrow for up, left arrow for left, down arrow for down, and right arrow for right
 * **Boost** – Space Bar
 * **Pause Menu** – Escape Key
+
+### Controllers
+#### Xbox
+![Xbox controls](https://github.com/nhstaple/FlatCell/blob/master/ECS189L_XboxOneLayout.png)
+#### Playstation
+![Playstation controls](https://github.com/nhstaple/FlatCell/blob/master/ECS189L_PS4Layout.png)
