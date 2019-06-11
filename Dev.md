@@ -1,4 +1,5 @@
 ### This is the main development wiki for the ECS 189L crowd of people.
+[Trello board.](https://github.com/nhstaple/FlatCell/projects/1)
 
 # [Game States](https://github.com/nhstaple/FlatCell/wiki/GameStates)
 How we managed different game states and such.
