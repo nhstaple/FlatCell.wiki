@@ -1,3 +1,5 @@
+### This is the main development wiki for the ECS 189L crowd of people.
+
 # Game States
 
 # Controllers
