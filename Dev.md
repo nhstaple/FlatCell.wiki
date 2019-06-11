@@ -9,10 +9,15 @@
 ##### Death & Respawn
 **`GeoObject.cs`** all `geo` objects have a health variable-
 ```c#
-if (health <= 0)
+public void Update()
 {
-    GameObject spawner = GameObject.FindWithTag("Spawner");
-    spawner.GetComponent<DotSpawner>().Kill(this.gameObject, lastHitBy);
+    // ...
+    if (health <= 0)
+    {
+        GameObject spawner = GameObject.FindWithTag("Spawner");
+        spawner.GetComponent<DotSpawner>().Kill(this.gameObject, lastHitBy);
+    }
+    // ...
 }
 ```
 For more on the spawner see [`DotSpawner.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/Spawner/DotSpawner.cs).
