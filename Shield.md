@@ -98,3 +98,8 @@ public void FlameOff()
     shield.Charge(Time.deltaTime);
 }
 ```
+#### From `UI`
+```c#
+IGeo p = player.GetComponent<PlayerController>();
+float fillPercent = p.GetShield().GetPercent();
+```
