@@ -100,6 +100,7 @@ public void FlameOff()
 ```
 #### From `UI`
 ```c#
+GameObject player = GameObject.FindWithTag("Player");
 IGeo p = player.GetComponent<PlayerController>();
 Shield shieldCopy = p.GetShield();
 float fillPercent = shieldCopy.GetPercent();
