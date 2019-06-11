@@ -12,6 +12,8 @@
 #### [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
 #### [DotController](https://github.com/nhstaple/FlatCell/wiki/DotController)
 
+## [UI](https://github.com/nhstaple/FlatCell/wiki/UI)
+
 ## [Interfaces](https://github.com/nhstaple/FlatCell/wiki/Interfaces)
 #### [IAI](https://github.com/nhstaple/FlatCell/wiki/IAI)
 #### [IAIBehaviour](https://github.com/nhstaple/FlatCell/wiki/IAIBehaviour)
