@@ -2,10 +2,10 @@
 ### [Home](https://github.com/nhstaple/FlatCell/wiki)
 
 # [Game](https://github.com/nhstaple/FlatCell/wiki/Game)
-### [Controls](https://github.com/nhstaple/FlatCell/wiki/Controls)
-### [Lore](https://github.com/nhstaple/FlatCell/wiki/Lore)
-### [Narrative](https://github.com/nhstaple/FlatCell/wiki/Narrative)
-### [Mechanics](https://github.com/nhstaple/FlatCell/wiki/Mechanics)
+#### [Controls](https://github.com/nhstaple/FlatCell/wiki/Controls)
+#### [Lore](https://github.com/nhstaple/FlatCell/wiki/Lore)
+#### [Narrative](https://github.com/nhstaple/FlatCell/wiki/Narrative)
+#### [Mechanics](https://github.com/nhstaple/FlatCell/wiki/Mechanics)
 
 # [Dev](https://github.com/nhstaple/FlatCell/wiki/Dev)
 ## [Game States](https://github.com/nhstaple/FlatCell/wiki/GameStates)
