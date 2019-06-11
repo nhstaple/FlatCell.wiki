@@ -1,3 +1,5 @@
+#### Nick S. - Game Logic 
+
 ### [Shield](https://github.com/nhstaple/FlatCell/wiki/Shield)
 **Location:**
 `Scripts/Geos/Shield.cs`
