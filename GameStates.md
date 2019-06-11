@@ -1,11 +1,11 @@
 # Start Menu
-### ['StartMenu.cs'](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/UI/StartMenu.cs)
+### [`StartMenu.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/UI/StartMenu.cs)
 4 Buttons are created which are Start, Control, About, and Quit. These buttons take the User from the Title screen to other scenes by using UnityEngine.Scenemanagement and we load scences by doing SceneManagement.LoadScene().
 # Win
-### ['UI.cs'](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/UI/UI.cs)
+### [`UI.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/UI/UI.cs)
 Once the player gets 20 in their score then the game transitions to a YOU WIN!!! screen. Below is a button that takes the user to the Title screen to restart the game.
 # Sub Menus
-### ['PauseMenu.cs'](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/UI/PauseMenu.cs)
+### [`PauseMenu.cs`](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/UI/PauseMenu.cs)
 This Menu is the same as the StartMenu except we freeze the game time whenever the pause screen is activated. Once we press Resume then the game time is set back to 1.0f if it is on the pause screen the time is set to 0.0f. In this Menu there are 3 buttons which are Resume, Title Screen, and Quit. 
 
 # Main Game Loop
