@@ -9,4 +9,7 @@ Information about the Player/AI controllers.
 # [Interfaces](https://github.com/nhstaple/FlatCell/wiki/Interfaces)
 Information about... _abstraction_ 😲
 
+# [UI](https://github.com/nhstaple/FlatCell/tree/dev/ProjectFiles/FlatCell/Assets/Scripts/UI)
+Information about the UI.
+
 # [Classes That Nick Didn't Have Time To Abstract](https://github.com/nhstaple/FlatCell/wiki/Classes-That-Nick-Didn't-Have-Time-To-Abstract)
