@@ -101,5 +101,6 @@ public void FlameOff()
 #### From `UI`
 ```c#
 IGeo p = player.GetComponent<PlayerController>();
-float fillPercent = p.GetShield().GetPercent();
+Shield shieldCopy = p.GetShield();
+float fillPercent = shieldCopy.GetPercent();
 ```
