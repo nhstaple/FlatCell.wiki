@@ -3,6 +3,7 @@
 
 # Game
 ### [Lore](https://github.com/nhstaple/FlatCell/wiki/Lore)
+### [Narrative](https://github.com/nhstaple/FlatCell/wiki/Narrative)
 ### [Mechanics](https://github.com/nhstaple/FlatCell/wiki/Mechanics)
 
 # [Dev](https://github.com/nhstaple/FlatCell/wiki/Dev)
