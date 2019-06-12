@@ -6,7 +6,7 @@ Click the version name links to be taken to the `Release` page where you can dow
 
 # Prototyping
 ## [v0.0.1 Init project](https://github.com/nhstaple/FlatCell/releases/tag/v0.0.1)
-Blatantly copied Exercise 2 from a previous assignment, source [ECS 189L Repo, dr-jam@github](https://github.com/dr-jam/ECS189L).
+Copied Exercise 2 from a previous assignment, source [ECS 189L Repo, dr-jam@github](https://github.com/dr-jam/ECS189L).
 * 2D movement
 * Copied cameras from prev. assignment.
 
