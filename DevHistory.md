@@ -2,7 +2,7 @@
 ### [See Releases for full information.](https://github.com/nhstaple/FlatCell/releases)
 ### [Information on "Stages.](https://github.com/nhstaple/FlatCell/projects/1)
 
-Click the version name links to be taken to the `Release` page where you can download a copy of the repository at that time. Feel free to use and share as a sample case :)
+Click the version name links to be taken to the `Release` page where you can download a copy of the repository at that time.
 
 # Prototyping
 ## [v0.0.1 Init project](https://github.com/nhstaple/FlatCell/releases/tag/v0.0.1)
