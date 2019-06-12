@@ -8,11 +8,11 @@
 #### [Mechanics](https://github.com/nhstaple/FlatCell/wiki/Mechanics)
 
 # [Dev](https://github.com/nhstaple/FlatCell/wiki/Dev)
+## [Dev History](https://github.com/nhstaple/FlatCell/wiki/DevHistory)
 ## [Game States](https://github.com/nhstaple/FlatCell/wiki/GameStates)
 ## [Controllers](https://github.com/nhstaple/FlatCell/wiki/Controllers)
 #### [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
 #### [DotController](https://github.com/nhstaple/FlatCell/wiki/DotController)
-## [Dev History](https://github.com/nhstaple/FlatCell/wiki/DevHistory)
 
 ## [UI](https://github.com/nhstaple/FlatCell/wiki/UI)
 #### [PauseMenu](https://github.com/nhstaple/FlatCell/blob/dev/ProjectFiles/FlatCell/Assets/Scripts/UI/PauseMenu.cs)
