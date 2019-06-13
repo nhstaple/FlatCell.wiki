@@ -28,12 +28,20 @@ Copied Exercise 2 from a previous assignment, source [ECS 189L Repo, dr-jam@gith
 
 ## [v0.0.7 Game Logic finalized for Friday](https://github.com/nhstaple/FlatCell/releases/tag/v0.0.7)
 * Abstracted `IProjectile`, `IWeapon`, and `IGeo`.
+### Downloads
+* [Source code](https://github.com/nhstaple/FlatCell/archive/v0.0.7.zip)
+* [Windows](https://github.com/nhstaple/FlatCell/releases/download/v0.0.7/FlatCell.Win.v0.0.7.zip)
+* [macOS](https://github.com/nhstaple/FlatCell/releases/download/v0.0.7/FlatCell.macOS.v0.0.7.app.zip)
 
 ## [v0.1.0 Stage 1 Complete](https://github.com/nhstaple/FlatCell/releases/tag/v0.1.0)
 * Added UI.
 
 ## [v0.1.1 ECS 189L Final Game Logic Build](https://github.com/nhstaple/FlatCell/releases/tag/v0.1.1)
 * Broken animations.
+### Downloads
+* [Source code](https://github.com/nhstaple/FlatCell/archive/v0.1.1.zip)
+* [Windows](https://github.com/nhstaple/FlatCell/releases/download/v0.1.1/FlatCell.Win.v0.1.1.zip)
+* [macOS](https://github.com/nhstaple/FlatCell/releases/download/v0.1.1/FlatCell.macOS.v0.1.1.app.zip)
 
 ## // ..
 Major undocumented UI progress because everything was integrated at the same time and there wasn't time to keep track of Release versions. 
@@ -44,3 +52,7 @@ Major undocumented UI progress because everything was integrated at the same tim
 * Added submenus.
 * Added win conditions.
 * Finished in-game HUD.
+### Downloads
+* [Source code](https://github.com/nhstaple/FlatCell/archive/v1.0.0.zip)
+* [Windows](https://github.com/nhstaple/FlatCell/releases/download/v1.0.0/FlatCell.Win.zip)
+* [macOS](https://github.com/nhstaple/FlatCell/releases/download/v1.0.0/FlatCell.macOS.app.zip)
