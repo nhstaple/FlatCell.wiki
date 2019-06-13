@@ -39,6 +39,7 @@ Copied Exercise 2 from a previous assignment, source [ECS 189L Repo, dr-jam@gith
 ## [v0.0.7 Game Logic finalized for Friday](https://github.com/nhstaple/FlatCell/releases/tag/v0.0.7)
 **June 6th, 2019**
 
+This is the version of the project that was presented at the game showcase on Friday.
 * Abstracted `IProjectile`, `IWeapon`, and `IGeo`.
 ### Downloads
 * [Source code](https://github.com/nhstaple/FlatCell/archive/v0.0.7.zip)
