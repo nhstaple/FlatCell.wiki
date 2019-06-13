@@ -1,6 +1,6 @@
 # History of ECS 189L Development
 ### [See Releases for full information.](https://github.com/nhstaple/FlatCell/releases)
-### [Information on "Stages"](https://github.com/nhstaple/FlatCell/projects/1).
+### [Information on "Stages".](https://github.com/nhstaple/FlatCell/projects/1)
 
 Click the version name links to be taken to the `Release` page where you can download a copy of the repository at that time.
 
