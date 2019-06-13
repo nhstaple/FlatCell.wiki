@@ -9,6 +9,9 @@
 
 # [Dev](https://github.com/nhstaple/FlatCell/wiki/Dev)
 ## [Dev History](https://github.com/nhstaple/FlatCell/wiki/DevHistory)
+#### [v0.0.7](https://github.com/nhstaple/FlatCell/wiki/DevHistory#v007-game-logic-finalized-for-friday)
+#### [v0.1.1]()
+#### [v1.0.0]()
 ## [Game States](https://github.com/nhstaple/FlatCell/wiki/GameStates)
 ## [Controllers](https://github.com/nhstaple/FlatCell/wiki/Controllers)
 #### [PlayerController](https://github.com/nhstaple/FlatCell/wiki/PlayerController)
